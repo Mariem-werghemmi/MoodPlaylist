@@ -1,0 +1,74 @@
+{
+  "donnees": {
+    "lignes_brutes": 114000,
+    "nb_chansons": 81198,
+    "nb_artistes": 17635,
+    "nb_genres": 113,
+    "taux_hits_%": 3.71,
+    "colonnes_utilisees": [
+      "acousticness",
+      "danceability",
+      "duration_ms",
+      "energy",
+      "explicit",
+      "instrumentalness",
+      "key",
+      "liveness",
+      "loudness",
+      "mode",
+      "speechiness",
+      "tempo",
+      "time_signature",
+      "valence"
+    ]
+  },
+  "kmeans": {
+    "k": 5,
+    "silhouette": 0.2185,
+    "humeurs": {
+      "Fête": 22728,
+      "Sombre": 18421,
+      "Calme": 15504,
+      "Intense": 14192,
+      "Mélancolie": 10353
+    }
+  },
+  "knn": {
+    "knn_meme_genre_%": 9.82,
+    "hasard_meme_genre_%": 1.34
+  },
+  "prediction": [
+    {
+      "modele": "Référence naïve",
+      "accuracy": 0.9629,
+      "precision_hit": 0.0,
+      "rappel_hit": 0.0,
+      "f1_hit": 0.0,
+      "roc_auc": 0.5
+    },
+    {
+      "modele": "Arbre de décision",
+      "accuracy": 0.5951,
+      "precision_hit": 0.0674,
+      "rappel_hit": 0.7711,
+      "f1_hit": 0.1239,
+      "roc_auc": 0.7445
+    },
+    {
+      "modele": "Random Forest",
+      "accuracy": 0.8663,
+      "precision_hit": 0.1664,
+      "rappel_hit": 0.6484,
+      "f1_hit": 0.2648,
+      "roc_auc": 0.8653
+    }
+  ],
+  "apriori": {
+    "transactions_chansons": 81198,
+    "items": 26,
+    "regles_hit": 36,
+    "regles_humeur": 47,
+    "artistes_multi_genres": 7976,
+    "regles_genres": 110
+  }
+}

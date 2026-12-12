@@ -1,0 +1,37 @@
+antecedents,consequents,support,confidence,lift
+explicit=oui,HIT,0.0066,0.077,2.07
+"acousticness=moyen, danceability=haut, energy=moyen",HIT,0.0061,0.076,2.04
+"acousticness=moyen, energy=moyen, humeur=Fête",HIT,0.0059,0.07,1.89
+"danceability=haut, energy=moyen, humeur=Fête",HIT,0.0072,0.068,1.84
+"energy=moyen, valence=moyen",HIT,0.0076,0.065,1.76
+"acousticness=moyen, danceability=haut",HIT,0.01,0.064,1.74
+"humeur=Fête, tempo=faible",HIT,0.0056,0.063,1.7
+"energy=moyen, humeur=Fête",HIT,0.0087,0.062,1.68
+"danceability=haut, energy=moyen",HIT,0.0093,0.062,1.67
+"acousticness=moyen, energy=moyen",HIT,0.01,0.062,1.66
+"acousticness=moyen, valence=moyen",HIT,0.0067,0.061,1.66
+"acousticness=moyen, tempo=faible",HIT,0.0069,0.061,1.65
+"danceability=haut, tempo=faible",HIT,0.0064,0.061,1.65
+"acousticness=moyen, humeur=Fête",HIT,0.0096,0.061,1.64
+"danceability=haut, valence=moyen",HIT,0.0062,0.06,1.62
+"danceability=haut, humeur=Fête",HIT,0.0118,0.059,1.59
+"acousticness=faible, energy=moyen",HIT,0.0058,0.059,1.59
+"energy=moyen, tempo=faible",HIT,0.0063,0.057,1.53
+"acousticness=moyen, speechiness=moyen",HIT,0.0056,0.056,1.5
+"energy=moyen, tempo=moyen",HIT,0.0065,0.056,1.5
+humeur=Fête,HIT,0.0152,0.054,1.46
+acousticness=moyen,HIT,0.0176,0.053,1.42
+energy=moyen,HIT,0.0174,0.052,1.41
+"tempo=faible, valence=moyen",HIT,0.0059,0.052,1.4
+danceability=haut,HIT,0.0169,0.051,1.37
+valence=moyen,HIT,0.0153,0.046,1.24
+"tempo=moyen, valence=haut",HIT,0.0053,0.044,1.19
+"speechiness=faible, tempo=moyen",HIT,0.0051,0.042,1.13
+"danceability=moyen, speechiness=faible",HIT,0.0055,0.041,1.09
+valence=haut,HIT,0.0135,0.04,1.09
+tempo=faible,HIT,0.0133,0.04,1.08
+tempo=moyen,HIT,0.0132,0.039,1.06
+danceability=moyen,HIT,0.0127,0.038,1.03
+speechiness=faible,HIT,0.0128,0.038,1.03
+humeur=Sombre,HIT,0.0086,0.038,1.02
+acousticness=faible,HIT,0.0125,0.038,1.01

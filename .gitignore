@@ -1,0 +1,11 @@
+# données et modèles (trop lourds pour GitHub, régénérés par train.py)
+data/*.csv
+models/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml

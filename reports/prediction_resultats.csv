@@ -1,0 +1,4 @@
+modele,accuracy,precision_hit,rappel_hit,f1_hit,roc_auc
+Référence naïve,0.9629,0.0,0.0,0.0,0.5
+Arbre de décision,0.5951,0.0674,0.7711,0.1239,0.7445
+Random Forest,0.8663,0.1664,0.6484,0.2648,0.8653
