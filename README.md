@@ -4,7 +4,7 @@
 > Recommandation musicale par humeur, prédiction de hits et découverte des fusions de genres
 > avec **4 algorithmes** : K-Means, KNN, Random Forest et Apriori.
 
-**Membres du groupe :** NOM Prénom · NOM Prénom · NOM Prénom — Classe : 3 DNI
+**Membres du groupe :** Mariem Werghemmi · Maissa Guezzi · Jihen Kammoun — Classe : 3 DNI
 
 ---
 
@@ -51,7 +51,7 @@ prédictions du Random Forest.
 Prérequis : **Python 3.10+**
 
 ```bash
-git clone https://github.com/<votre-compte>/MoodPlaylist.git
+git clone https://github.com/Mariem-werghemmi/MoodPlaylist.git
 cd MoodPlaylist
 python -m venv venv
 venv\Scripts\activate          # Windows   |   source venv/bin/activate   (Linux/Mac)
